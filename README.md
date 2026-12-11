@@ -17,3 +17,18 @@ This repository contains Python notebooks and scripts for analyzing Aadhaar enro
 - Supports dynamic user input for focused analysis (e.g., select state/district/pincode).
 
 ## Folder Structure
+
+```text
+aadhaar-analysis/
+│
+├── data/
+│   ├── raw/
+│   └── cleaned/
+│
+├── notebooks/
+│   ├── data_cleaner.ipynb
+│   └── data_analysis.ipynb
+│
+└── README.md
+'''
+The original CSV files are not included in this repository.
